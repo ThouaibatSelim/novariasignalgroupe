@@ -1,0 +1,10 @@
+Dictionnaire MCD
+
+utilisateur_id : agent
+utilisateur_id_1 : auteur
+
+Mets les trois fichiers (.loo + les deux exports) dans docs/, sur une branche, puis ouvre une PR vers develop.
+Préviens Michaëla qu'elle peut commencer le dictionnaire, avec ces trois notes :
+dans Signalement, utilisateur_id = auteur ou agent (selon ton test) ;
+dans Commentaire, utilisateur_id = l'auteur du commentaire ;
+dans les migrations Laravel, les clés primaires s'appelleront id.
